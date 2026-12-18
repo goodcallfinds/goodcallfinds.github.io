@@ -1,0 +1,29 @@
+{
+  "keywords": ["link", "links", "enlace", "liga"],
+  "accounts": {
+    "17841415305973628": {
+      "username": "goodcallfinds",
+      "lang": "en"
+    },
+    "17841461512071831": {
+      "username": "goodcallfindses",
+      "lang": "es"
+    }
+  },
+  "messages": {
+    "en": {
+      "dm": "Here's the one from the video 👇\n{url}\n\nAs an Amazon Associate I earn from qualifying purchases.",
+      "public_reply": "Sent! Check your DMs 📩"
+    },
+    "es": {
+      "dm": "Aquí está el del video 👇\n{url}\n\nComo Asociado de Amazon, gano con compras que califican.",
+      "public_reply": "¡Listo! Revisa tus mensajes 📩"
+    }
+  },
+  "media": {
+    "18132628556014009": {"product": "ANCEL AD310", "url": "https://www.amazon.com/dp/B01G5EA74I?tag=goodcallfinds-20"},
+    "18674591467056148": {"product": "ANCEL AD310", "url": "https://www.amazon.com/dp/B01G5EA74I?tag=goodcallfinds-20"},
+    "18106381169550466": {"product": "Cosori TurboBlaze", "url": "https://www.amazon.com/dp/B0C33CHG99?tag=goodcallfinds-20"},
+    "18101719007236578": {"product": "Cosori TurboBlaze", "url": "https://www.amazon.com/dp/B0C33CHG99?tag=goodcallfinds-20"}
+  }
+}
