@@ -1,0 +1,24 @@
+name: Instagram comment LINK -> DM
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: ig-link-dm
+  cancel-in-progress: false
+
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Answer LINK comments
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: python automation/ig_link_dm.py
