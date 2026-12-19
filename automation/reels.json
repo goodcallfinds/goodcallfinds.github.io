@@ -1,5 +1,10 @@
 {
-  "keywords": ["link", "links", "enlace", "liga"],
+  "keywords": [
+    "link",
+    "links",
+    "enlace",
+    "liga"
+  ],
   "accounts": {
     "17841415305973628": {
       "username": "goodcallfinds",
@@ -21,9 +26,37 @@
     }
   },
   "media": {
-    "18132628556014009": {"product": "ANCEL AD310", "url": "https://www.amazon.com/dp/B01G5EA74I?tag=goodcallfinds-20"},
-    "18674591467056148": {"product": "ANCEL AD310", "url": "https://www.amazon.com/dp/B01G5EA74I?tag=goodcallfinds-20"},
-    "18106381169550466": {"product": "Cosori TurboBlaze", "url": "https://www.amazon.com/dp/B0C33CHG99?tag=goodcallfinds-20"},
-    "18101719007236578": {"product": "Cosori TurboBlaze", "url": "https://www.amazon.com/dp/B0C33CHG99?tag=goodcallfinds-20"}
+    "18132628556014009": {
+      "product": "ANCEL AD310",
+      "url": "https://www.amazon.com/dp/B01G5EA74I?tag=goodcallfinds-20"
+    },
+    "18674591467056148": {
+      "product": "ANCEL AD310",
+      "url": "https://www.amazon.com/dp/B01G5EA74I?tag=goodcallfinds-20"
+    },
+    "18106381169550466": {
+      "product": "Cosori TurboBlaze",
+      "url": "https://www.amazon.com/dp/B0C33CHG99?tag=goodcallfinds-20"
+    },
+    "18101719007236578": {
+      "product": "Cosori TurboBlaze",
+      "url": "https://www.amazon.com/dp/B0C33CHG99?tag=goodcallfinds-20"
+    },
+    "18103689509460924": {
+      "product": "TempPro Lightning TP622",
+      "url": "https://www.amazon.com/dp/B0BBR2RL6X?tag=goodcallfinds-20"
+    },
+    "17997556227117505": {
+      "product": "TempPro Lightning TP622",
+      "url": "https://www.amazon.com/dp/B0BBR2RL6X?tag=goodcallfinds-20"
+    },
+    "17922850377553100": {
+      "product": "NOCO GENIUS1",
+      "url": "https://www.amazon.com/dp/B07W46BX31?tag=goodcallfinds-20"
+    },
+    "17909632086607505": {
+      "product": "NOCO GENIUS1",
+      "url": "https://www.amazon.com/dp/B07W46BX31?tag=goodcallfinds-20"
+    }
   }
 }
