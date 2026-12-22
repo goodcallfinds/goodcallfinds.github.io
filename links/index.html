@@ -38,6 +38,30 @@ footer{text-align:center}
 
 <div class="cat">New · Nuevo 🔥</div>
 
+<a class="p" href="https://www.amazon.com/dp/B0BTHBL5M3?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
+<b>Uproot Cleaner Pro pet hair remover</b>
+<span>Scrapes out the pet hair stuck in your rug. Not for sweaters or knits.<span lang="es">Saca el pelo de mascota enredado en la alfombra. No lo uses en suéteres ni tejidos.</span></span>
+<i>View on Amazon</i></a>
+<details class="r" id="B0BTHBL5M3"><summary>Honest review · Reseña honesta</summary>
+<div lang="en">
+<p>A good call if pet hair stays in your rug after you vacuum. You scrape by hand and the hair comes up in clumps. A Reader’s Digest reviewer found it pulled out dirt and hair her vacuum had left behind.</p>
+<ul>
+<li><b>The catch:</b> it can catch loose threads and leave holes, and a big rug takes a long time.</li>
+<li><b>Good for:</b> rugs and thicker upholstery in homes with dogs or cats.</li>
+<li><b>Skip it if:</b> you want it for sweaters, knits or Berber carpet.</li>
+</ul>
+</div>
+<div lang="es">
+<p>Buena compra si el pelo de tu mascota sigue en la alfombra después de aspirar. Raspas a mano y el pelo sale en bolas. A una redactora de Reader’s Digest le sacó tierra y pelo que su aspiradora había dejado.</p>
+<ul>
+<li><b>El defecto:</b> puede enganchar hilos sueltos y dejar huecos, y una alfombra grande toma mucho tiempo.</li>
+<li><b>Para quién sí:</b> casas con perros o gatos, en alfombras y tapizados gruesos.</li>
+<li><b>Para quién no:</b> el que lo quiere para suéteres, tejidos o alfombra bereber.</li>
+</ul>
+</div>
+<p class="s">Sources · Fuentes: <a href="https://rd.com/?p=1818867" rel="noopener" target="_blank">Reader’s Digest</a></p>
+</details>
+
 <a class="p" href="https://www.amazon.com/dp/B0H5JYF279?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
 <b>TempSpike Plus wireless meat thermometer</b>
 <span>Gift for the one who grills: no wires, phone pings when it's done.<span lang="es">Regalo para el que hace la parrilla: sin cables, te avisa al celular.</span></span>
@@ -302,4 +326,22 @@ footer{text-align:center}
 </div>
 
 <footer><a href="../">About</a><a href="../privacy.html">Privacy</a>© 2026 Good Call Finds</footer>
-</div></body></html>
+</div><script>
+// Swap in the Amazon tracking ID of the network the visitor came from.
+// Source: ?s=youtube (or instagram, tiktok, pinterest, facebook), else the
+// referrer. Unknown visitors keep goodcallfinds-20, already in the links.
+(function () {
+  var nets = ["youtube", "instagram", "tiktok", "pinterest", "facebook"];
+  var src = (new URLSearchParams(location.search).get("s") || "").toLowerCase();
+  if (nets.indexOf(src) < 0) {
+    var host = "";
+    try { host = new URL(document.referrer).hostname.toLowerCase(); } catch (e) {}
+    src = nets.filter(function (n) { return host.split(".").indexOf(n) >= 0; })[0];
+  }
+  if (!src) return;
+  document.querySelectorAll('a[href^="https://www.amazon.com/"]').forEach(function (a) {
+    a.href = a.href.replace("tag=goodcallfinds-20", "tag=gcf" + src + "-20");
+  });
+})();
+</script>
+</body></html>
