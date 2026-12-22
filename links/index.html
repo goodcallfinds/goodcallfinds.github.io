@@ -326,4 +326,22 @@ footer{text-align:center}
 </div>
 
 <footer><a href="../">About</a><a href="../privacy.html">Privacy</a>© 2026 Good Call Finds</footer>
-</div></body></html>
+</div><script>
+// Swap in the Amazon tracking ID of the network the visitor came from.
+// Source: ?s=youtube (or instagram, tiktok, pinterest, facebook), else the
+// referrer. Unknown visitors keep goodcallfinds-20, already in the links.
+(function () {
+  var nets = ["youtube", "instagram", "tiktok", "pinterest", "facebook"];
+  var src = (new URLSearchParams(location.search).get("s") || "").toLowerCase();
+  if (nets.indexOf(src) < 0) {
+    var host = "";
+    try { host = new URL(document.referrer).hostname.toLowerCase(); } catch (e) {}
+    src = nets.filter(function (n) { return host.split(".").indexOf(n) >= 0; })[0];
+  }
+  if (!src) return;
+  document.querySelectorAll('a[href^="https://www.amazon.com/"]').forEach(function (a) {
+    a.href = a.href.replace("tag=goodcallfinds-20", "tag=gcf" + src + "-20");
+  });
+})();
+</script>
+</body></html>
