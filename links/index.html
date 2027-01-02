@@ -25,24 +25,49 @@ footer{text-align:center}
 .r div+div{border-top:1px solid #24413b;margin-top:12px;padding-top:4px}
 .r p{margin:8px 0}.r ul{margin:8px 0;padding-left:18px}.r li{margin:6px 0}
 .r .s{padding:0 16px 8px;font-size:13px;color:var(--m)}
+.p,.p b,.p .d{overflow:hidden}
+.p{display:grid;grid-template-columns:112px 1fr;column-gap:14px;align-content:start;padding:12px}
+.p img{grid-row:1/4;width:112px;height:112px;object-fit:cover;border-radius:10px;background:#0c1917}
+.p>:not(img){grid-column:2}.p:not(:has(img))>*{grid-column:1/3}
+.p span span,.p b span{display:inline;font:inherit;color:inherit;margin:0}.p i{justify-self:start;align-self:end}.p i span{color:var(--bg)!important}
+html:not(.js) .lg{display:none}html:not(.js) .w span[lang]{display:block}
+.p b{font-size:16px}
+.big .p{grid-template-columns:1fr}.big .p>*{grid-column:1!important;grid-row:auto}.big .p img{width:100%;height:auto;aspect-ratio:600/296;margin-bottom:10px}
+.big .p b{font-size:19px}.big .p i{font-size:16px;padding:10px 20px;margin-top:12px;justify-self:stretch;text-align:center}
+.big h2{font-size:17px;margin:18px 0 8px}
+.r{margin:-6px 0 14px}.r summary{padding:8px 14px;font-size:13px}
+.lg{margin-top:10px!important}.lg button,.chips button{background:none;color:var(--t);border:1px solid #3b5b53;border-radius:999px;padding:9px 16px;font:600 14px/1.2 inherit;font-family:inherit;margin:0 4px;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 6px}.chips button{margin:0}
+button[aria-pressed=true]{background:var(--y)!important;color:var(--bg)!important;border-color:var(--y)!important}
+.js[data-l=es] .w [lang=en],.js[data-l=en] .w [lang=es]{display:none!important}
+.js .cat{display:none}.js .top img{width:56px;height:56px}.js .top h1{font-size:22px;margin:6px 0 0}.js .w{padding-top:16px}.js .disc{margin:12px 0 0;font-size:12px;padding:8px 12px}
+.hide{display:none!important}
 </style></head><body><div class="w">
 
 <div class="top">
 <img src="../avatar.png" alt="Good Call Finds">
 <h1>Good Call <span style="color:var(--y)">Finds</span></h1>
-<p>Worth it? Find out in 30 seconds.</p>
-<p lang="es">¿Vale la pena? Te lo digo en 30 segundos.</p>
+<p><span lang="en">Worth it? Find out in 30 seconds.</span><span lang="es">¿Vale la pena? Te lo digo en 30 segundos.</span></p>
+<p class="lg"><button type="button" data-l="es">Español</button><button type="button" data-l="en">English</button></p>
 </div>
 
-<p class="disc"><span lang="es">Como afiliado de Amazon gano comisiones por compras que califican.</span><br>As an Amazon Associate I earn from qualifying purchases.</p>
+<p class="disc"><span lang="es">Como afiliado de Amazon gano comisiones por compras que califican.</span><span lang="en">As an Amazon Associate I earn from qualifying purchases.</span></p>
+
+<div id="latest" hidden></div>
+<div class="chips" id="chips" hidden>
+<button type="button" data-c="all"><span lang="en">All</span><span lang="es">Todo</span></button>
+<button type="button" data-c="car"><span lang="en">Car 🚗</span><span lang="es">Carro 🚗</span></button>
+<button type="button" data-c="home"><span lang="en">Kitchen &amp; home 🍳</span><span lang="es">Cocina y casa 🍳</span></button>
+</div>
 
 <div class="cat">Carro · Car 🚗</div>
 
 <a class="p" href="https://www.amazon.com/dp/B08C7K99WW?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>AstroAI long-handle windshield cleaner</b>
-<span>Reaches the inside corners of the glass. The handle can slip.<span lang="es">Llega a las esquinas del vidrio por dentro. El mango se puede cerrar.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B08C7K99WW"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B08C7K99WW.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">AstroAI long-handle windshield cleaner</span><span lang="es">Limpiador de parabrisas con mango largo AstroAI</span></b>
+<span class="d"><span lang="en">Reaches the inside corners of the glass. The handle can slip.</span><span lang="es">Llega a las esquinas del vidrio por dentro. El mango se puede cerrar.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B08C7K99WW"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if the inside of your windshield is always hazy and you can’t reach the corners. The handle extends to 21 inches. Put ammonia-free cleaner on the cloth, wipe, then go over it with a dry one.</p>
 <ul>
@@ -65,10 +90,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B01M0ARG3X?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>ANCEL BA101 car battery tester</b>
-<span>Tells you if the battery is good or needs replacing. It won’t charge it.<span lang="es">Te dice si la batería está buena o hay que cambiarla. No la carga.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B01M0ARG3X"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B01M0ARG3X.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">ANCEL BA101 car battery tester</span><span lang="es">Probador de batería ANCEL BA101</span></b>
+<span class="d"><span lang="en">Tells you if the battery is good or needs replacing. It won’t charge it.</span><span lang="es">Te dice si la batería está buena o hay que cambiarla. No la carga.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B01M0ARG3X"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if your car is slow to start when it’s cold. You clip it to the battery, type in a number from the label and it says if the battery is good or should be replaced. AAA says a battery loses about 35% of its strength at 32°F, and that most last three to five years.</p>
 <ul>
@@ -91,10 +117,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B01J8DLGU2?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>AstroAI digital tire gauge</b>
-<span>Tells you if a tire is low. It won’t add air.<span lang="es">Te dice si a la llanta le falta aire. No la infla.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B01J8DLGU2"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B01J8DLGU2.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">AstroAI digital tire gauge</span><span lang="es">Medidor digital de llantas AstroAI</span></b>
+<span class="d"><span lang="en">Tells you if a tire is low. It won’t add air.</span><span lang="es">Te dice si a la llanta le falta aire. No la infla.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B01J8DLGU2"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if your tire light comes on when it gets cold. You press it on the valve and read the number on the screen. AAA says a tire loses about 1 PSI for every 10°F the temperature drops.</p>
 <ul>
@@ -117,10 +144,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B00IPS4APU?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>Rain-X windshield repair kit</b>
-<span>Fills a small rock chip. You can still see it a little.<span lang="es">Rellena un golpe chico en el parabrisas. Todavía se nota un poco.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B00IPS4APU"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B00IPS4APU.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">Rain-X windshield repair kit</span><span lang="es">Kit Rain-X para reparar el parabrisas</span></b>
+<span class="d"><span lang="en">Fills a small rock chip. You can still see it a little.</span><span lang="es">Rellena un golpe chico en el parabrisas. Todavía se nota un poco.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B00IPS4APU"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call for a small, fresh rock chip you want to treat at home. You stick the tool over the chip, the resin goes in and the sun hardens it.</p>
 <ul>
@@ -143,10 +171,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B0CGLTPKBZ?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>ETENWOLF Vortex S6 cordless tire inflator</b>
-<span>Fills a tire with no cord and stops on its own. It’s loud.<span lang="es">Infla la llanta sin cable y se detiene solo. Hace ruido.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B0CGLTPKBZ"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B0CGLTPKBZ.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">ETENWOLF Vortex S6 cordless tire inflator</span><span lang="es">Inflador sin cable ETENWOLF Vortex S6</span></b>
+<span class="d"><span lang="en">Fills a tire with no cord and stops on its own. It’s loud.</span><span lang="es">Infla la llanta sin cable y se detiene solo. Hace ruido.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B0CGLTPKBZ"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if you want to fill a tire without a gas station or a cord. You set the pressure and it stops when it gets there. In our clip it took a flat car tire to 35 PSI in 3 minutes and 42 seconds.</p>
 <ul>
@@ -169,10 +198,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B07F31J7S9?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>AUTOWN tire plug kit</b>
-<span>Plugs a nail hole so you can get to a shop.<span lang="es">Tapa el hueco de un clavo para llegar al taller.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B07F31J7S9"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B07F31J7S9.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">AUTOWN tire plug kit</span><span lang="es">Kit de parches para llanta AUTOWN</span></b>
+<span class="d"><span lang="en">Plugs a nail hole so you can get to a shop.</span><span lang="es">Tapa el hueco de un clavo para llegar al taller.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B07F31J7S9"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call to keep in the trunk for the day you find a nail in your tire. You open up the hole, push in a sticky strip and the leak is plugged.</p>
 <ul>
@@ -195,10 +225,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B0GFNF9P3L?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>3W floor mats for Ford F-150 SuperCrew</b>
-<span>Made to fit, with high sides. Check your year first.<span lang="es">Hechas a la medida, con bordes altos. Revisa tu año antes.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B0GFNF9P3L"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B0GFNF9P3L.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">3W floor mats for Ford F-150 SuperCrew</span><span lang="es">Alfombras 3W para Ford F-150 SuperCrew</span></b>
+<span class="d"><span lang="en">Made to fit, with high sides. Check your year first.</span><span lang="es">Hechas a la medida, con bordes altos. Revisa tu año antes.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B0GFNF9P3L"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if your F-150’s floor mats are worn out or slide around. They’re cut for the truck, and the sides sit higher to hold mud and water.</p>
 <ul>
@@ -221,10 +252,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B0D9VPW238?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>TOPDON CarPal OBD2 reader for your phone</b>
-<span>Shows the code behind a dashboard light. Some features need a yearly plan.<span lang="es">Muestra el código de la luz del tablero. Algunas funciones piden pago anual.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B0D9VPW238"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B0D9VPW238.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">TOPDON CarPal OBD2 reader for your phone</span><span lang="es">Lector de fallas TOPDON CarPal para el celular</span></b>
+<span class="d"><span lang="en">Shows the code behind a dashboard light. Some features need a yearly plan.</span><span lang="es">Muestra el código de la luz del tablero. Algunas funciones piden pago anual.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B0D9VPW238"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if warning lights stress you out and you like using your phone. It plugs in under the steering wheel, reads the car’s systems and tells you how serious a fault is. AutoGuide tried one on a Toyota Tacoma and liked how clearly it explains the codes.</p>
 <ul>
@@ -247,10 +279,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B07SHJVK4G?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>Cerakote Trim Coat wipes</b>
-<span>Brings gray plastic trim back to black. Go thin or it streaks.<span lang="es">Devuelve el negro a los plásticos grises. Si pones de más, mancha.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B07SHJVK4G"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B07SHJVK4G.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">Cerakote Trim Coat wipes</span><span lang="es">Toallitas Cerakote para plásticos del carro</span></b>
+<span class="d"><span lang="en">Brings gray plastic trim back to black. Go thin or it streaks.</span><span lang="es">Devuelve el negro a los plásticos grises. Si pones de más, mancha.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B07SHJVK4G"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if your car’s black plastic has turned gray. You clean it, wipe on a ceramic coating and let it dry for an hour. Cerakote says it holds past 200 washes.</p>
 <ul>
@@ -273,10 +306,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B07N9F65VV?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>Meguiar’s Quik Scratch Eraser kit</b>
-<span>Fades light scratches with your own drill.<span lang="es">Disimula rayones leves con tu propio taladro.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B07N9F65VV"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B07N9F65VV.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">Meguiar’s Quik Scratch Eraser kit</span><span lang="es">Kit quitarrayones Meguiar’s</span></b>
+<span class="d"><span lang="en">Fades light scratches with your own drill.</span><span lang="es">Disimula rayones leves con tu propio taladro.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B07N9F65VV"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call for light scratches you don’t want to pay a shop for. The pad goes on a regular drill and the kit brings the cream and a towel. Car and Driver picked it as best overall in its 2024 scratch remover test.</p>
 <ul>
@@ -299,10 +333,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B0DXW2FP8Y?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>Rain-X Repellency wiper blades (22" + 22")</b>
-<span>They leave a water repellent as they wipe. Check your size first.<span lang="es">Dejan un repelente de agua al limpiar. Revisa tu medida antes.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B0DXW2FP8Y"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B0DXW2FP8Y.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">Rain-X Repellency wiper blades (22" + 22")</span><span lang="es">Limpiaparabrisas Rain-X (22" + 22")</span></b>
+<span class="d"><span lang="en">They leave a water repellent as they wipe. Check your size first.</span><span lang="es">Dejan un repelente de agua al limpiar. Revisa tu medida antes.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B0DXW2FP8Y"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if your wipers already leave streaks. They wipe and put down a water repellent at the same time. Rain-X says the adapter fits 96% of vehicles.</p>
 <ul>
@@ -325,10 +360,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B015TKUPIC?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>NOCO Boost GB40 jump starter</b>
-<span>Start a dead battery yourself, no second car.<span lang="es">Arranca tu batería sin otro carro.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B015TKUPIC"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B015TKUPIC.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">NOCO Boost GB40 jump starter</span><span lang="es">Arrancador de batería NOCO GB40</span></b>
+<span class="d"><span lang="en">Start a dead battery yourself, no second car.</span><span lang="es">Arranca tu batería sin otro carro.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B015TKUPIC"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call to keep in the glove box. It starts your car without a second one. TechGearLab used it to start a Ford Explorer with a drained battery three times in cold weather.</p>
 <ul>
@@ -349,10 +385,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B01G5EA74I?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>ANCEL AD310 OBD2 scanner</b>
-<span>Find out why the check-engine light is on.<span lang="es">Descubre por qué se prendió la luz del motor.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B01G5EA74I"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B01G5EA74I.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">ANCEL AD310 OBD2 scanner</span><span lang="es">Escáner OBD2 ANCEL AD310</span></b>
+<span class="d"><span lang="en">Find out why the check-engine light is on.</span><span lang="es">Descubre por qué se prendió la luz del motor.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B01G5EA74I"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if you want to know why the check-engine light is on before you see a mechanic. Plug it in, read the code, and the screen explains it. No subscription.</p>
 <ul>
@@ -375,10 +412,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B07W46BX31?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>NOCO GENIUS1 battery maintainer</b>
-<span>Keeps a parked car's battery ready, even in winter.<span lang="es">Mantiene cargada la batería del carro parado, aunque haga frío.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B07W46BX31"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B07W46BX31.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">NOCO GENIUS1 battery maintainer</span><span lang="es">Mantenedor de batería NOCO GENIUS1</span></b>
+<span class="d"><span lang="en">Keeps a parked car's battery ready, even in winter.</span><span lang="es">Mantiene cargada la batería del carro parado, aunque haga frío.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B07W46BX31"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if your car or motorcycle sits for days. Leave it connected and it keeps the battery charged. A five-charger comparison on Yahoo Autos praised how easy it is to use.</p>
 <ul>
@@ -399,10 +437,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B084RQKLV8?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>Cerakote headlight restoration kit</b>
-<span>Clears yellow headlights. You sand them by hand.<span lang="es">Aclara los faros amarillos. Hay que lijarlos a mano.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B084RQKLV8"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B084RQKLV8.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">Cerakote headlight restoration kit</span><span lang="es">Kit Cerakote para faros amarillos</span></b>
+<span class="d"><span lang="en">Clears yellow headlights. You sand them by hand.</span><span lang="es">Aclara los faros amarillos. Hay que lijarlos a mano.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B084RQKLV8"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>Worth trying before you pay for new headlights. You clean off the yellow, wet sand by hand and wipe on a ceramic coating. Cerakote says it takes about 30 minutes and no power tools.</p>
 <ul>
@@ -425,10 +464,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B07QR4Q42L?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>AstroAI portable tire inflator</b>
-<span>Fill a low tire at home or on the road.<span lang="es">Infla una llanta baja donde estés.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B07QR4Q42L"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B07QR4Q42L.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">AstroAI portable tire inflator</span><span lang="es">Inflador portátil AstroAI</span></b>
+<span class="d"><span lang="en">Fill a low tire at home or on the road.</span><span lang="es">Infla una llanta baja donde estés.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B07QR4Q42L"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>Handy to keep in the car for a low tire. It plugs into the 12-volt outlet and shuts off at the pressure you set. In Tom’s Guide’s test it filled a tire to 30 PSI in 3 minutes 40 seconds.</p>
 <ul>
@@ -453,10 +493,11 @@ footer{text-align:center}
 <div class="cat">New · Nuevo 🔥</div>
 
 <a class="p" href="https://www.amazon.com/dp/B089NLQ7SF?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>PECULA fridge thermometer, 2 pack</b>
-<span>Shows if your fridge is really cold. It has no alert.<span lang="es">Te dice si tu refrigerador enfría bien. No avisa solo.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B089NLQ7SF"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B089NLQ7SF.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">PECULA fridge thermometer, 2 pack</span><span lang="es">Termómetro para refrigerador PECULA (2)</span></b>
+<span class="d"><span lang="en">Shows if your fridge is really cold. It has no alert.</span><span lang="es">Te dice si tu refrigerador enfría bien. No avisa solo.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B089NLQ7SF"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if your fridge only has a dial with numbers. You put it on the middle shelf and read it the next day. The FDA says a fridge should be at 40°F or below, and that few controls show the real temperature.</p>
 <ul>
@@ -479,10 +520,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B0BK2R8TQB?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>OXO soap dispensing dish brush</b>
-<span>Dries faster than a sponge. Some buyers say it leaks soap.<span lang="es">Se seca más rápido que una esponja. Algunos dicen que gotea jabón.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B0BK2R8TQB"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B0BK2R8TQB.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">OXO soap dispensing dish brush</span><span lang="es">Cepillo para platos OXO con jabón</span></b>
+<span class="d"><span lang="en">Dries faster than a sponge. Some buyers say it leaks soap.</span><span lang="es">Se seca más rápido que una esponja. Algunos dicen que gotea jabón.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B0BK2R8TQB"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if your sponge is always wet. You fill the handle with dish soap and press the button while you scrub. Researchers in Norway found that kitchen brushes dried overnight and had fewer bacteria than sponges.</p>
 <ul>
@@ -505,10 +547,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B082314NFL?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>Zulay handheld milk frother</b>
-<span>Coffee shop foam at home. Runs on two AA batteries.<span lang="es">Espuma de cafetería en casa. Usa dos pilas AA.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B082314NFL"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B082314NFL.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">Zulay handheld milk frother</span><span lang="es">Espumador de leche Zulay</span></b>
+<span class="d"><span lang="en">Coffee shop foam at home. Runs on two AA batteries.</span><span lang="es">Espuma de cafetería en casa. Usa dos pilas AA.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B082314NFL"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if you like foam on your coffee or hot chocolate and don’t want a big machine. You dip it in the milk and hold the button. Bob Vila picked it as best overall in its handheld frother guide.</p>
 <ul>
@@ -529,10 +572,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B08PP48979?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>COSORI electric glass kettle, 1.7 L</b>
-<span>Boils water fast and shuts itself off. The glass gets hot.<span lang="es">Hierve rápido y se apaga solo. El vidrio se calienta mucho.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B08PP48979"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B08PP48979.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">COSORI electric glass kettle, 1.7 L</span><span lang="es">Hervidor eléctrico de vidrio COSORI, 1.7 L</span></b>
+<span class="d"><span lang="en">Boils water fast and shuts itself off. The glass gets hot.</span><span lang="es">Hierve rápido y se apaga solo. El vidrio se calienta mucho.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B08PP48979"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if you make tea, instant coffee or soup often. It lights up while it heats and turns off by itself. Tom’s Guide tested a smaller version and called it affordable, easy to use and fast.</p>
 <ul>
@@ -553,10 +597,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B0DNZQRJ3L?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>Fullstar 12-in-1 vegetable chopper</b>
-<span>Onions diced with one push of the lid. It takes some force.<span lang="es">Cebolla en cubitos con solo bajar la tapa. Pide algo de fuerza.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B0DNZQRJ3L"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B0DNZQRJ3L.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">Fullstar 12-in-1 vegetable chopper</span><span lang="es">Picador de verduras Fullstar 12 en 1</span></b>
+<span class="d"><span lang="en">Onions diced with one push of the lid. It takes some force.</span><span lang="es">Cebolla en cubitos con solo bajar la tapa. Pide algo de fuerza.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B0DNZQRJ3L"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if you chop onions almost every day. You set the onion on the blades, push the lid and the cubes land in the container. CNN Underscored tested the 4-in-1 version and called it “the tool for chopping onions.”</p>
 <ul>
@@ -579,10 +624,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B0BTHBL5M3?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>Uproot Cleaner Pro pet hair remover</b>
-<span>Scrapes out the pet hair stuck in your rug. Not for sweaters or knits.<span lang="es">Saca el pelo de mascota enredado en la alfombra. No lo uses en suéteres ni tejidos.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B0BTHBL5M3"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B0BTHBL5M3.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">Uproot Cleaner Pro pet hair remover</span><span lang="es">Quitapelos de mascota Uproot Cleaner Pro</span></b>
+<span class="d"><span lang="en">Scrapes out the pet hair stuck in your rug. Not for sweaters or knits.</span><span lang="es">Saca el pelo de mascota enredado en la alfombra. No lo uses en suéteres ni tejidos.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B0BTHBL5M3"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if pet hair stays in your rug after you vacuum. You scrape by hand and the hair comes up in clumps. A Reader’s Digest reviewer found it pulled out dirt and hair her vacuum had left behind.</p>
 <ul>
@@ -603,10 +649,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B0H5JYF279?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>TempSpike Plus wireless meat thermometer</b>
-<span>Gift for the one who grills: no wires, phone pings when it's done.<span lang="es">Regalo para el que hace la parrilla: sin cables, te avisa al celular.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B0H5JYF279"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B0H5JYF279.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">TempSpike Plus wireless meat thermometer</span><span lang="es">Termómetro inalámbrico para carne TempSpike Plus</span></b>
+<span class="d"><span lang="en">Gift for the one who grills: no wires, phone pings when it's done.</span><span lang="es">Regalo para el que hace la parrilla: sin cables, te avisa al celular.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B0H5JYF279"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if you cook big cuts on the grill or in the oven. The probe stays in the meat and you check the temperature on your phone, no wires. AmazingRibs measured it within one degree on the meat end.</p>
 <ul>
@@ -629,10 +676,11 @@ footer{text-align:center}
 <div class="cat">Cocina y casa · Kitchen &amp; home</div>
 
 <a class="p" href="https://www.amazon.com/dp/B0BBR2RL6X?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>TempPro Lightning meat thermometer</b>
-<span>Juicy chicken and steak, no guessing.<span lang="es">Pollo y carne jugosos, sin adivinar.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B0BBR2RL6X"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B0BBR2RL6X.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">TempPro Lightning meat thermometer</span><span lang="es">Termómetro de carne TempPro Lightning</span></b>
+<span class="d"><span lang="en">Juicy chicken and steak, no guessing.</span><span lang="es">Pollo y carne jugosos, sin adivinar.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B0BBR2RL6X"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if you’re tired of guessing whether the chicken is done. It’s fast, the display rotates for left-handed cooks, and you can rinse it under the tap.</p>
 <ul>
@@ -653,10 +701,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B09XFGWM2B?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>BISSELL Little Green Pet Deluxe</b>
-<span>Couch, carpet, car seats and pet accidents.<span lang="es">Sofá, alfombra, asientos del carro y accidentes de mascotas.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B09XFGWM2B"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B09XFGWM2B.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">BISSELL Little Green Pet Deluxe</span><span lang="es">Limpiadora de manchas BISSELL Little Green Pet</span></b>
+<span class="d"><span lang="en">Couch, carpet, car seats and pet accidents.</span><span lang="es">Sofá, alfombra, asientos del carro y accidentes de mascotas.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B09XFGWM2B"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if you have pets or kids and you get to the stain early. In Good Morning America’s test it improved dirt and ketchup on a rug, and dog urine on a sofa.</p>
 <ul>
@@ -679,10 +728,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B0C33CHG99?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>COSORI TurboBlaze air fryer (6 qt)</b>
-<span>Weeknight dinners, less oil, less mess.<span lang="es">Cenas rápidas con menos aceite.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B0C33CHG99"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B0C33CHG99.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">COSORI TurboBlaze air fryer (6 qt)</span><span lang="es">Freidora de aire COSORI TurboBlaze (6 qt)</span></b>
+<span class="d"><span lang="en">Weeknight dinners, less oil, less mess.</span><span lang="es">Cenas rápidas con menos aceite.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B0C33CHG99"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call for a family that cooks on weeknights. TechGearLab ranked it second of ten and named it best for families. Fries came out crunchy and salmon came out juicy.</p>
 <ul>
@@ -703,10 +753,11 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B0D3ZBFMW6?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>Chef Preserve vacuum sealer</b>
-<span>Keep food fresh longer, waste less.<span lang="es">La comida dura más, botas menos.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B0D3ZBFMW6"><summary>Reseña honesta · Honest review</summary>
+<img src="img/B0D3ZBFMW6.jpg" alt="" width="600" height="296" loading="lazy">
+<b><span lang="en">Chef Preserve vacuum sealer</span><span lang="es">Selladora al vacío Chef Preserve</span></b>
+<span class="d"><span lang="en">Keep food fresh longer, waste less.</span><span lang="es">La comida dura más, botas menos.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B0D3ZBFMW6"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>It can work for leftovers and meat you’ll eat within days. It’s small, charges by USB and stays off the counter. I wouldn’t buy it to stock a freezer.</p>
 <ul>
@@ -729,10 +780,10 @@ footer{text-align:center}
 </details>
 
 <a class="p" href="https://www.amazon.com/dp/B09BDGQYW5?tag=goodcallfinds-20" rel="sponsored noopener" target="_blank">
-<b>Crock-Pot electric lunch box</b>
-<span>A hot lunch at work, no microwave line.<span lang="es">Almuerzo caliente sin hacer cola.</span></span>
-<i>Ver en Amazon · View on Amazon</i></a>
-<details class="r" id="B09BDGQYW5"><summary>Reseña honesta · Honest review</summary>
+<b><span lang="en">Crock-Pot electric lunch box</span><span lang="es">Lonchera eléctrica Crock-Pot</span></b>
+<span class="d"><span lang="en">A hot lunch at work, no microwave line.</span><span lang="es">Almuerzo caliente sin hacer cola.</span></span>
+<i><span lang="en">View on Amazon</span><span lang="es">Ver en Amazon</span></i></a>
+<details class="r" id="B09BDGQYW5"><summary><span lang="en">Honest review</span><span lang="es">Reseña honesta</span></summary>
 <div lang="en">
 <p>A good call if you bring lunch to work and hate the microwave line. Plug it in and it warms soup, stew and pasta. A Yahoo reviewer said the soup didn’t leak in their bag.</p>
 <ul>
@@ -754,7 +805,7 @@ footer{text-align:center}
 <p class="s">Sources · Fuentes: <a href="https://bestreviews.com/kitchen/slow-cookers/crock-pot-electric-lunch-portable-food-warmer" rel="noopener" target="_blank">BestReviews</a> · <a href="https://www.yahoo.com/lifestyle/tried-loved-lunch-sized-crock-030346044.html" rel="noopener" target="_blank">Yahoo</a></p>
 </details>
 
-<p class="disc">We didn’t test these products ourselves. We read independent tests and tell you the good and the bad, with sources. As an Amazon Associate I earn from qualifying purchases. It doesn’t change your price.<br><span lang="es">No probamos estos productos. Leímos pruebas independientes y te contamos lo bueno y lo malo, con las fuentes. Como afiliado de Amazon gano comisiones por compras que califican. A ti no te cuesta más.</span></p>
+<p class="disc"><span lang="en">We didn’t test these products ourselves. We read independent tests and tell you the good and the bad, with sources. As an Amazon Associate I earn from qualifying purchases. It doesn’t change your price. Photos are frames from our videos; clip credits are in each video’s description.</span><span lang="es">No probamos estos productos. Leímos pruebas independientes y te contamos lo bueno y lo malo, con las fuentes. Como afiliado de Amazon gano comisiones por compras que califican. A ti no te cuesta más. Las fotos son cuadros de nuestros videos; los créditos están en la descripción de cada video.</span></p>
 
 <div class="soc">
 <a href="https://www.youtube.com/@GoodCallFinds">YouTube EN</a>
@@ -765,8 +816,133 @@ footer{text-align:center}
 <a href="https://www.instagram.com/goodcallfindses">Instagram ES</a>
 </div>
 
-<footer><a href="../">About</a><a href="../privacy.html">Privacy</a>© 2026 Good Call Finds</footer>
+<footer><a href="../">About</a><a href="../privacy.html">Privacy</a>© 2027 Good Call Finds</footer>
 </div><script>
+// Which product each video shows, and when that video goes live (UTC).
+// New video: add one line per language. The page puts the product of the
+// newest live video on top by itself; products without a live video go last.
+var VIDEOS = [
+  ["es", "2026-12-18T01:37Z", "B01G5EA74I"],
+  ["es", "2026-12-18T01:37Z", "B0C33CHG99"],
+  ["en", "2026-12-18T01:37Z", "B01G5EA74I"],
+  ["en", "2026-12-18T01:37Z", "B0C33CHG99"],
+  ["en", "2026-12-19T00:19Z", "B0BBR2RL6X"],
+  ["es", "2026-12-19T00:19Z", "B0BBR2RL6X"],
+  ["en", "2026-12-19T00:19Z", "B07W46BX31"],
+  ["es", "2026-12-19T00:19Z", "B07W46BX31"],
+  ["es", "2026-12-19T02:09Z", "B09XFGWM2B"],
+  ["en", "2026-12-19T02:09Z", "B09XFGWM2B"],
+  ["es", "2026-12-19T23:00Z", "B0H5JYF279"],
+  ["en", "2026-12-20T01:00Z", "B0H5JYF279"],
+  ["es", "2026-12-20T18:01Z", "B0H5JYF279 B09XFGWM2B B07W46BX31"],
+  ["en", "2026-12-20T20:01Z", "B07W46BX31 B09XFGWM2B B0H5JYF279"],
+  ["es", "2026-12-22T23:00Z", "B0BTHBL5M3"],
+  ["en", "2026-12-23T01:00Z", "B0BTHBL5M3"],
+  ["es", "2026-12-23T23:00Z", "B015TKUPIC"],
+  ["en", "2026-12-24T01:00Z", "B015TKUPIC"],
+  ["es", "2026-12-24T23:00Z", "B082314NFL"],
+  ["en", "2026-12-25T01:00Z", "B082314NFL"],
+  ["es", "2026-12-25T23:00Z", "B08PP48979"],
+  ["en", "2026-12-26T01:00Z", "B08PP48979"],
+  ["es", "2026-12-26T23:00Z", "B0DNZQRJ3L"],
+  ["en", "2026-12-27T01:00Z", "B0DNZQRJ3L"],
+  ["es", "2026-12-27T23:00Z", "B084RQKLV8"],
+  ["en", "2026-12-28T01:00Z", "B084RQKLV8"],
+  ["es", "2026-12-28T23:00Z", "B0D9VPW238"],
+  ["en", "2026-12-29T01:00Z", "B0D9VPW238"],
+  ["es", "2026-12-29T23:00Z", "B07SHJVK4G"],
+  ["en", "2026-12-30T01:00Z", "B07SHJVK4G"],
+  ["es", "2026-12-30T23:00Z", "B07N9F65VV"],
+  ["en", "2026-12-31T01:00Z", "B07N9F65VV"],
+  ["es", "2026-12-31T23:00Z", "B0DXW2FP8Y"],
+  ["en", "2027-01-01T01:00Z", "B0DXW2FP8Y"],
+  ["es", "2027-01-01T23:00Z", "B00IPS4APU"],
+  ["en", "2027-01-02T01:00Z", "B00IPS4APU"],
+  ["es", "2027-01-02T17:00Z", "B0DNZQRJ3L B082314NFL B08PP48979"],
+  ["en", "2027-01-02T19:00Z", "B0DNZQRJ3L B082314NFL B08PP48979"],
+  ["es", "2027-01-02T23:00Z", "B0CGLTPKBZ"],
+  ["en", "2027-01-03T01:00Z", "B0CGLTPKBZ"],
+  ["es", "2027-01-03T23:00Z", "B07F31J7S9"],
+  ["en", "2027-01-04T01:00Z", "B07F31J7S9"],
+  ["es", "2027-01-04T17:00Z", "B015TKUPIC B0CGLTPKBZ B07F31J7S9"],
+  ["en", "2027-01-04T19:00Z", "B015TKUPIC B0CGLTPKBZ B07F31J7S9"],
+  ["es", "2027-01-04T23:00Z", "B0GFNF9P3L"],
+  ["en", "2027-01-05T01:00Z", "B0GFNF9P3L"],
+  ["es", "2027-01-05T17:00Z", "B0BK2R8TQB"],
+  ["en", "2027-01-05T19:00Z", "B0BK2R8TQB"],
+  ["es", "2027-01-06T17:00Z", "B01J8DLGU2"],
+  ["en", "2027-01-06T19:00Z", "B01J8DLGU2"],
+  ["es", "2027-01-07T17:00Z", "B089NLQ7SF"],
+  ["en", "2027-01-07T19:00Z", "B089NLQ7SF"],
+  ["es", "2027-01-08T17:00Z", "B01M0ARG3X"],
+  ["en", "2027-01-08T19:00Z", "B01M0ARG3X"],
+  ["es", "2027-01-09T17:00Z", "B08C7K99WW"],
+  ["en", "2027-01-09T19:00Z", "B08C7K99WW"],
+  ["es", "2027-01-09T23:00Z", "B015TKUPIC"],
+  ["en", "2027-01-10T01:00Z", "B015TKUPIC"]
+];
+(function () {
+  var root = document.documentElement, q = new URLSearchParams(location.search);
+  var $ = function (s, e) { return [].slice.call((e || document).querySelectorAll(s)); };
+  var now = new Date().toISOString().slice(0, 16) + "Z";
+  var latest = document.getElementById("latest"), chips = document.getElementById("chips");
+  var items = {}, order = [], cat = "all";
+  var first = document.querySelector(".cat");
+  $(".cat, .p").forEach(function (e) {
+    if (e.className === "cat") { cat = /Car /.test(e.textContent) ? "car" : "home"; return; }
+    var id = (e.href.match(/dp\/(\w{10})/) || [])[1];
+    if (!id) return;
+    items[id] = { a: e, r: document.getElementById(id), c: cat };
+    order.push(id);
+  });
+  function show(id, on) {
+    [items[id].a, items[id].r].forEach(function (e) { if (e) e.classList.toggle("hide", !on); });
+  }
+  function press(list, test) {
+    list.forEach(function (b) { b.setAttribute("aria-pressed", test(b) ? "true" : "false"); });
+  }
+  function filter(c) {
+    press($("button", chips), function (b) { return b.dataset.c === c; });
+    order.forEach(function (id) { show(id, c === "all" || items[id].c === c); });
+  }
+  function render(l) {
+    root.dataset.l = l; root.lang = l;
+    press($(".lg button"), function (b) { return b.dataset.l === l; });
+    var live = VIDEOS.filter(function (v) { return v[0] === l && v[1] <= now; })
+      .sort(function (x, y) { return x[1] < y[1] ? 1 : -1; });
+    var seen = {};
+    live.forEach(function (v) { v[2].split(" ").forEach(function (id) { seen[id] = seen[id] || v[1]; }); });
+    order.slice().sort(function (x, y) {
+      return (seen[y] || "").localeCompare(seen[x] || "") || order.indexOf(x) - order.indexOf(y);
+    }).forEach(function (id) {
+      first.parentNode.insertBefore(items[id].a, first);
+      if (items[id].r) first.parentNode.insertBefore(items[id].r, first);
+    });
+    // ?p=ASIN shows that product on top; otherwise the newest video.
+    var want = (q.get("p") || "").toUpperCase().split(",").filter(function (id) { return items[id]; });
+    var top = want.length ? want : live.length ? live[0][2].split(" ").filter(function (id) { return items[id]; }) : [];
+    latest.textContent = "";
+    latest.hidden = !top.length;
+    latest.className = top.length === 1 ? "big" : "";
+    var h = document.createElement("h2");
+    h.textContent = l === "es" ? "👇 Del video más reciente" : "👇 From our latest video";
+    if (want.length) h.textContent = l === "es" ? "👇 El del video" : "👇 From the video";
+    latest.appendChild(h);
+    top.forEach(function (id) {
+      var c = items[id].a.cloneNode(true); c.classList.remove("hide");
+      var im = c.querySelector("img"); if (im) im.loading = "eager";
+      latest.appendChild(c);
+    });
+  }
+  root.classList.add("js");
+  chips.hidden = false;
+  $("button", chips).forEach(function (b) { b.onclick = function () { filter(b.dataset.c); }; });
+  $(".lg button").forEach(function (b) { b.onclick = function () { render(b.dataset.l); }; });
+  var l = (q.get("l") || navigator.language || "en").toLowerCase().slice(0, 2);
+  render(l === "es" ? "es" : "en");
+  filter("all");
+})();
+
 // Swap in the Amazon tracking ID of the network the visitor came from.
 // Source: ?s=youtube (or instagram, tiktok, pinterest, facebook), else the
 // referrer. Unknown visitors keep goodcallfinds-20, already in the links.
